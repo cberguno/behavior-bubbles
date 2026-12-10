@@ -17,33 +17,45 @@
   {
     "label": "Ariel",
     "class": "4C",
-    "count": 1,
+    "count": 2,
     "events": [
       {
         "time": "2026-12-10T11:58:00-06:00",
         "reason": "not being lined up"
+      },
+      {
+        "time": "2026-12-10T14:16:00-06:00",
+        "reason": "talking"
       }
     ]
   },
   {
     "label": "Mia",
     "class": "4C",
-    "count": 1,
+    "count": 2,
     "events": [
       {
         "time": "2026-12-10T11:58:00-06:00",
         "reason": "not being lined up"
+      },
+      {
+        "time": "2026-12-10T14:16:00-06:00",
+        "reason": "talking"
       }
     ]
   },
   {
     "label": "Richard",
     "class": "4C",
-    "count": 1,
+    "count": 2,
     "events": [
       {
         "time": "2026-12-10T12:41:00-06:00",
         "reason": "pushing in the line"
+      },
+      {
+        "time": "2026-12-10T14:16:00-06:00",
+        "reason": "talking"
       }
     ]
   },
@@ -76,11 +88,15 @@
   {
     "label": "Jorge",
     "class": "4C",
-    "count": 1,
+    "count": 2,
     "events": [
       {
         "time": "2026-12-10T14:00:00-06:00",
         "reason": "giggling in class"
+      },
+      {
+        "time": "2026-12-10T14:16:00-06:00",
+        "reason": "speaking"
       }
     ]
   }
