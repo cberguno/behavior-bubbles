@@ -7,7 +7,8 @@
     "label": "Adriana"
   },
   {
-    "label": "Ailyn"
+    "label": "Ailyn",
+    "class": "4C"
   },
   {
     "label": "Alia"
@@ -50,30 +51,27 @@
     "class": "4B"
   },
   {
-    "label": "David"
+    "label": "David",
+    "class": "4C"
   },
   {
     "label": "Deyberson",
     "class": "4B"
   },
   {
-    "label": "Deyverson"
+    "label": "Deyverson",
+    "class": "4C"
   },
   {
-    "label": "Dulce"
+    "label": "Dulce",
+    "class": "4C"
   },
   {
     "label": "Genesis"
   },
   {
-    "label": "Gerardo"
-  },
-  {
     "label": "Javier",
     "class": "4C"
-  },
-  {
-    "label": "Jayden"
   },
   {
     "label": "Jorge",
@@ -96,7 +94,8 @@
     "class": "4B"
   },
   {
-    "label": "Mario"
+    "label": "Mario",
+    "class": "4C"
   },
   {
     "label": "Melina",
@@ -111,14 +110,16 @@
     "class": "4C"
   },
   {
-    "label": "Samara"
+    "label": "Samara",
+    "class": "4C"
   },
   {
     "label": "Scarlett",
     "class": "4B"
   },
   {
-    "label": "Wilber"
+    "label": "Wilber",
+    "class": "4C"
   },
   {
     "label": "Yareli Camacho",
