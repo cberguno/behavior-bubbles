@@ -99,5 +99,16 @@
         "reason": "speaking"
       }
     ]
+  },
+  {
+    "label": "Samara",
+    "class": "4C",
+    "count": 1,
+    "events": [
+      {
+        "time": "2026-12-10T14:19:00-06:00",
+        "reason": "talking"
+      }
+    ]
   }
 ]
