@@ -13,7 +13,8 @@
     "label": "Alia"
   },
   {
-    "label": "Allison"
+    "label": "Allison",
+    "class": "4B"
   },
   {
     "label": "Andres Castillo"
@@ -25,7 +26,8 @@
     "label": "Anthony"
   },
   {
-    "label": "Anyelin"
+    "label": "Anyelin",
+    "class": "4B"
   },
   {
     "label": "Ariel",
@@ -88,10 +90,12 @@
     "label": "Mario"
   },
   {
-    "label": "Melina"
+    "label": "Melina",
+    "class": "4B"
   },
   {
-    "label": "Nicole"
+    "label": "Nicole",
+    "class": "4B"
   },
   {
     "label": "Richard",
@@ -101,7 +105,8 @@
     "label": "Samara"
   },
   {
-    "label": "Scarlett"
+    "label": "Scarlett",
+    "class": "4B"
   },
   {
     "label": "Wilber"
