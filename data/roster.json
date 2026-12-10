@@ -1,6 +1,7 @@
 [
   {
-    "label": "Aaron"
+    "label": "Aaron",
+    "class": "4B"
   },
   {
     "label": "Adriana"
@@ -27,7 +28,8 @@
     "label": "Anyelin"
   },
   {
-    "label": "Ariel"
+    "label": "Ariel",
+    "class": "4B"
   },
   {
     "label": "Arturo"
@@ -60,13 +62,15 @@
     "label": "Gerardo"
   },
   {
-    "label": "Javier"
+    "label": "Javier",
+    "class": "4B"
   },
   {
     "label": "Jayden"
   },
   {
-    "label": "Jorge"
+    "label": "Jorge",
+    "class": "4B"
   },
   {
     "label": "Joshua"
@@ -90,7 +94,8 @@
     "label": "Nicole"
   },
   {
-    "label": "Richard"
+    "label": "Richard",
+    "class": "4B"
   },
   {
     "label": "Samara"
@@ -109,6 +114,10 @@
   {
     "label": "Yareli Camacho",
     "id": "yareli-camacho-2",
+    "class": "4B"
+  },
+  {
+    "label": "Mia",
     "class": "4B"
   }
 ]
