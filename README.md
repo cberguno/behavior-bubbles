@@ -1,0 +1,5 @@
+# Behavior Bubbles display
+
+A public, automatically refreshing display. Public files and git history are visible to everyone; never publish student names, initials, classes, counts, or other identifiable data without authorization and consideration of school policy. The supplied example is fictional.
+
+The board fetches data/YYYY-MM-DD.json for the current America/Chicago date every five seconds. An absent file displays an empty board. Each JSON file is an array containing only `label`, `class`, and `count`. It displays the four highest counts and all ties at fourth place. Display labels may be first names or initials, but initials are not necessarily anonymous. The file should be computed from that day's private bubble log using the given rules, not estimated. After an update is pushed and GitHub Pages deploys it, polling picks it up; deployment and browser cache may introduce additional delay. A connection error is displayed rather than claiming that old data is current. Do not add secrets to this repository.
