@@ -46,5 +46,42 @@
         "reason": "pushing in the line"
       }
     ]
+  },
+  {
+    "label": "David",
+    "class": "4C",
+    "count": 1,
+    "events": [
+      {
+        "time": "2026-12-10T14:00:00-06:00",
+        "reason": "giggling in class"
+      }
+    ]
+  },
+  {
+    "label": "Mario",
+    "class": "4C",
+    "count": 2,
+    "events": [
+      {
+        "time": "2026-12-10T14:00:00-06:00",
+        "reason": "giggling in class"
+      },
+      {
+        "time": "2026-12-10T14:01:00-06:00",
+        "reason": "giggling in class"
+      }
+    ]
+  },
+  {
+    "label": "Jorge",
+    "class": "4C",
+    "count": 1,
+    "events": [
+      {
+        "time": "2026-12-10T14:00:00-06:00",
+        "reason": "giggling in class"
+      }
+    ]
   }
 ]
