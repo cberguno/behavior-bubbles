@@ -53,5 +53,27 @@
         "reason": "standing up and talking to people around him"
       }
     ]
+  },
+  {
+    "label": "Cruz",
+    "class": "4B",
+    "count": 1,
+    "events": [
+      {
+        "time": "2026-12-11T11:58:00-06:00",
+        "reason": "playing"
+      }
+    ]
+  },
+  {
+    "label": "Nicole",
+    "class": "4B",
+    "count": 1,
+    "events": [
+      {
+        "time": "2026-12-11T11:58:00-06:00",
+        "reason": "playing"
+      }
+    ]
   }
 ]
