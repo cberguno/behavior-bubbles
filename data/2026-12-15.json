@@ -356,5 +356,18 @@
         "delta": 1
       }
     ]
+  },
+  {
+    "label": "Nicole",
+    "class": "4B",
+    "count": 1,
+    "events": [
+      {
+        "id": "92f4fe62-ff76-4a38-a407-6a053a91e4d4",
+        "time": "2026-12-15T20:05:00.000Z",
+        "reason": "sitting weirdly on her chair",
+        "delta": 1
+      }
+    ]
   }
 ]
