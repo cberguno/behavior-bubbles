@@ -310,16 +310,10 @@
   {
     "label": "Deyberson",
     "class": "4B",
-    "count": 4,
+    "count": 3,
     "events": [
       {
         "id": "0f5c37ba-3f13-44c8-809b-55ac83d97add",
-        "time": "2026-12-15T17:20:00Z",
-        "reason": "Walking out of the classroom to the restroom without letting anyone know",
-        "delta": 1
-      },
-      {
-        "id": "b8e42029-b255-4fbb-8a36-c96c99f7f60e",
         "time": "2026-12-15T17:20:00Z",
         "reason": "Walking out of the classroom to the restroom without letting anyone know",
         "delta": 1
