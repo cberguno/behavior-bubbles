@@ -291,7 +291,7 @@
   {
     "label": "Cruz",
     "class": "4B",
-    "count": 3,
+    "count": 4,
     "events": [
       {
         "id": "3ad0db5e-7034-4a3b-894b-f38836a77dc4",
@@ -309,6 +309,12 @@
         "id": "30574e59-dac2-46b4-a8f8-cc2047815970",
         "time": "2026-12-15T19:29:00.000Z",
         "reason": "blurring out",
+        "delta": 1
+      },
+      {
+        "id": "8d076b00-11f2-4600-b15d-30da6bf4569a",
+        "time": "2026-12-15T20:25:00.000Z",
+        "reason": "sticking paper clips inside the computer",
         "delta": 1
       }
     ]
@@ -353,12 +359,18 @@
   {
     "label": "Luis",
     "class": "4B",
-    "count": 1,
+    "count": 2,
     "events": [
       {
         "id": "1a5ca1d0-c62d-4333-b564-e4ee0dc24b08",
         "time": "2026-12-15T17:59:00Z",
         "reason": "Talking in the line",
+        "delta": 1
+      },
+      {
+        "id": "515f9e91-ba5b-4d1a-a92c-299135416537",
+        "time": "2026-12-15T20:25:00.000Z",
+        "reason": "sticking paper clips inside the computer",
         "delta": 1
       }
     ]
