@@ -316,7 +316,7 @@
   {
     "label": "Deyberson",
     "class": "4B",
-    "count": 3,
+    "count": 4,
     "events": [
       {
         "id": "0f5c37ba-3f13-44c8-809b-55ac83d97add",
@@ -334,6 +334,12 @@
         "id": "a69e115e-07e1-4405-9f22-ce616479ba7f",
         "time": "2026-12-15T17:55:00Z",
         "reason": "Playing under the table in the classroom",
+        "delta": 1
+      },
+      {
+        "id": "614feedb-07be-42c6-8d6b-d16ccd0fd02a",
+        "time": "2026-12-15T19:58:00.000Z",
+        "reason": "playing with a paper airplane",
         "delta": 1
       }
     ]
