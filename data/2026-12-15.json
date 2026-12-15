@@ -5,49 +5,349 @@
     "count": 2,
     "events": [
       {
+        "id": "f4252c57-0cf9-48d5-945f-e2a22cefcd01",
         "time": "2026-12-15T15:23:00Z",
-        "reason": "Sitting in my chair"
+        "reason": "Sitting in my chair",
+        "delta": 1
       },
       {
+        "id": "a2e2f2c0-fd34-40e4-b11c-0009e1a2159e",
         "time": "2026-12-15T15:24:00Z",
-        "reason": "Not standing up from my chair"
-      }
-    ]
-  },
-  {
-    "label": "Ailyn",
-    "class": "4C",
-    "count": 2,
-    "events": [
-      {
-        "time": "2026-12-15T15:50:00Z",
-        "reason": "Not working"
-      },
-      {
-        "time": "2026-12-15T15:51:00Z",
-        "reason": "Playing in class"
+        "reason": "Not standing up from my chair",
+        "delta": 1
       }
     ]
   },
   {
     "label": "Adriana",
     "class": "4C",
-    "count": 1,
+    "count": 2,
     "events": [
       {
+        "id": "bf3a4929-b884-48a1-93fb-8898b331501e",
         "time": "2026-12-15T15:49:00Z",
-        "reason": "Not working"
+        "reason": "Not working",
+        "delta": 1
+      },
+      {
+        "id": "8bab728d-8049-4b04-b586-02ca0fa60d51",
+        "time": "2026-12-15T16:05:57.034Z",
+        "reason": "Not following directions",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Ailyn",
+    "class": "4C",
+    "count": 4,
+    "events": [
+      {
+        "id": "f69b36e6-1dc9-4e65-8f11-207ea252a886",
+        "time": "2026-12-15T15:50:00Z",
+        "reason": "Not working",
+        "delta": 1
+      },
+      {
+        "id": "28f56b22-edf5-47d3-9b86-963f9b15d9c6",
+        "time": "2026-12-15T15:51:00Z",
+        "reason": "Playing in class",
+        "delta": 1
+      },
+      {
+        "id": "a7c18515-6950-4783-bd42-0a477ebff30f",
+        "time": "2026-12-15T16:02:00Z",
+        "reason": "Playing with her money",
+        "delta": 1
+      },
+      {
+        "id": "d0a2304c-3fef-4422-937b-bbc5bcf201f2",
+        "time": "2026-12-15T16:24:00Z",
+        "reason": "Walking with the computers open in the hall",
+        "delta": 1
       }
     ]
   },
   {
     "label": "Alia",
     "class": "4C",
+    "count": 2,
+    "events": [
+      {
+        "id": "f6881d22-497d-4b39-8652-51860eb2ebd2",
+        "time": "2026-12-15T15:51:00Z",
+        "reason": "Not working",
+        "delta": 1
+      },
+      {
+        "id": "13509cc1-4fc9-473d-ad9b-88967c74aa97",
+        "time": "2026-12-15T16:04:24.901Z",
+        "reason": "Not following directions",
+        "delta": 1
+      },
+      {
+        "id": "6f4fef04-393a-4e58-8b70-a230769eb096",
+        "time": "2026-12-15T16:04:33.451Z",
+        "reason": "Minus adjustment",
+        "delta": -1
+      },
+      {
+        "id": "692ef793-b07f-4ebd-aab2-70f8c790df67",
+        "time": "2026-12-15T16:24:00Z",
+        "reason": "Walking with the computers open in the hall",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Ariel",
+    "class": "4C",
+    "count": 4,
+    "events": [
+      {
+        "id": "fefc320c-3b0b-4318-89f3-73df02e1b7d5",
+        "time": "2026-12-15T16:04:13.189Z",
+        "reason": "Not following directions",
+        "delta": 1
+      },
+      {
+        "id": "90ebc4d5-ca3e-47e3-85d5-601b19415d3e",
+        "time": "2026-12-15T16:04:20.335Z",
+        "reason": "Not following directions",
+        "delta": 1
+      },
+      {
+        "id": "c976d81d-be9c-4f37-85c0-6cecae367feb",
+        "time": "2026-12-15T16:21:00Z",
+        "reason": "Talking in the hall",
+        "delta": 1
+      },
+      {
+        "id": "2b92f797-74a3-42a3-b4d3-5eefaf72e005",
+        "time": "2026-12-15T16:53:00Z",
+        "reason": "Reason not given",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Jorge",
+    "class": "4C",
     "count": 1,
     "events": [
       {
-        "time": "2026-12-15T15:51:00Z",
-        "reason": "Not working"
+        "id": "126beacb-c438-45a6-906b-a72a829bca02",
+        "time": "2026-12-15T16:04:37.935Z",
+        "reason": "Not following directions",
+        "delta": 1
+      },
+      {
+        "id": "34802f46-9385-4768-a138-30cb59bd1054",
+        "time": "2026-12-15T16:04:46.368Z",
+        "reason": "Not following directions",
+        "delta": 1
+      },
+      {
+        "id": "d3e72ec2-0696-4c60-ac37-c682a5c54118",
+        "time": "2026-12-15T16:12:09.740Z",
+        "reason": "Minus adjustment",
+        "delta": -1
+      }
+    ]
+  },
+  {
+    "label": "Aaron",
+    "class": "4C",
+    "count": 2,
+    "events": [
+      {
+        "id": "0c58f583-741e-484c-9445-9820ffa02146",
+        "time": "2026-12-15T16:04:49.317Z",
+        "reason": "Not following directions",
+        "delta": 1
+      },
+      {
+        "id": "51fed887-8e38-42c0-9157-b23a7afd296e",
+        "time": "2026-12-15T16:24:00Z",
+        "reason": "Not getting in line on time; playing on the computer in the hall",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Mario",
+    "class": "4C",
+    "count": 2,
+    "events": [
+      {
+        "id": "9320aabd-7e76-4d3c-8ce2-225b7696e02a",
+        "time": "2026-12-15T16:04:53.736Z",
+        "reason": "Not following directions",
+        "delta": 1
+      },
+      {
+        "id": "e0b0a70b-fa6b-4e18-9725-bfbb988ca047",
+        "time": "2026-12-15T16:50:00Z",
+        "reason": "Hanging out in the hall",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Mia",
+    "class": "4C",
+    "count": 1,
+    "events": [
+      {
+        "id": "e3b58542-a179-4fcf-8522-6f92c6e8a667",
+        "time": "2026-12-15T16:06:17.040Z",
+        "reason": "Not following directions",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "David",
+    "class": "4C",
+    "count": 2,
+    "events": [
+      {
+        "id": "cb944857-5cc8-4bd2-9552-82505e2b10fd",
+        "time": "2026-12-15T16:14:00Z",
+        "reason": "Not whispering in the hall",
+        "delta": 1
+      },
+      {
+        "id": "c5d3d9be-5262-49f2-9c48-6daa64df3d95",
+        "time": "2026-12-15T16:31:00Z",
+        "reason": "Running",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Andres Castillo",
+    "class": "4B",
+    "count": 4,
+    "events": [
+      {
+        "id": "6160e731-3812-4c53-8e41-656eaf84824a",
+        "time": "2026-12-15T16:50:00Z",
+        "reason": "Throwing an airplane in the hall",
+        "delta": 1
+      },
+      {
+        "id": "e52fc794-172a-4bd7-b859-ab86bd1cb919",
+        "time": "2026-12-15T17:58:00Z",
+        "reason": "Dancing in the line",
+        "delta": 1
+      },
+      {
+        "id": "ebe35263-d31e-4fd5-b57f-1edd83b39c4b",
+        "time": "2026-12-15T18:00:00Z",
+        "reason": "Playing in the hall",
+        "delta": 1
+      },
+      {
+        "id": "22923157-72e0-48a0-a4ef-ee81a12db851",
+        "time": "2026-12-15T18:01:00Z",
+        "reason": "Talking in the hall",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Javier",
+    "class": "4C",
+    "count": 1,
+    "events": [
+      {
+        "id": "cd219664-a837-4a5b-8844-45259848346b",
+        "time": "2026-12-15T16:50:00Z",
+        "reason": "Hanging out in the hall",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Arturo",
+    "class": "4B",
+    "count": 2,
+    "events": [
+      {
+        "id": "8be2f496-e013-41e6-b199-2cffbc86753b",
+        "time": "2026-12-15T17:12:00Z",
+        "reason": "Ripping the tags off his desk",
+        "delta": 1
+      },
+      {
+        "id": "904601a7-e1af-4890-bbd7-3f7687b87e19",
+        "time": "2026-12-15T17:12:00Z",
+        "reason": "Not working",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Cruz",
+    "class": "4B",
+    "count": 2,
+    "events": [
+      {
+        "id": "3ad0db5e-7034-4a3b-894b-f38836a77dc4",
+        "time": "2026-12-15T17:15:00Z",
+        "reason": "Standing up",
+        "delta": 1
+      },
+      {
+        "id": "5805c04a-c28c-4a72-b757-7282dcab24c5",
+        "time": "2026-12-15T17:55:00Z",
+        "reason": "Playing under the table in the classroom",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Deyberson",
+    "class": "4B",
+    "count": 4,
+    "events": [
+      {
+        "id": "0f5c37ba-3f13-44c8-809b-55ac83d97add",
+        "time": "2026-12-15T17:20:00Z",
+        "reason": "Walking out of the classroom to the restroom without letting anyone know",
+        "delta": 1
+      },
+      {
+        "id": "b8e42029-b255-4fbb-8a36-c96c99f7f60e",
+        "time": "2026-12-15T17:20:00Z",
+        "reason": "Walking out of the classroom to the restroom without letting anyone know",
+        "delta": 1
+      },
+      {
+        "id": "4355f592-4279-4ced-8203-a435d097d3e7",
+        "time": "2026-12-15T17:37:00Z",
+        "reason": "Not working",
+        "delta": 1
+      },
+      {
+        "id": "a69e115e-07e1-4405-9f22-ce616479ba7f",
+        "time": "2026-12-15T17:55:00Z",
+        "reason": "Playing under the table in the classroom",
+        "delta": 1
+      }
+    ]
+  },
+  {
+    "label": "Luis",
+    "class": "4B",
+    "count": 1,
+    "events": [
+      {
+        "id": "1a5ca1d0-c62d-4333-b564-e4ee0dc24b08",
+        "time": "2026-12-15T17:59:00Z",
+        "reason": "Talking in the line",
+        "delta": 1
       }
     ]
   }
