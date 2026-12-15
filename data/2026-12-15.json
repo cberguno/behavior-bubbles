@@ -291,7 +291,7 @@
   {
     "label": "Cruz",
     "class": "4B",
-    "count": 2,
+    "count": 3,
     "events": [
       {
         "id": "3ad0db5e-7034-4a3b-894b-f38836a77dc4",
@@ -303,6 +303,12 @@
         "id": "5805c04a-c28c-4a72-b757-7282dcab24c5",
         "time": "2026-12-15T17:55:00Z",
         "reason": "Playing under the table in the classroom",
+        "delta": 1
+      },
+      {
+        "id": "30574e59-dac2-46b4-a8f8-cc2047815970",
+        "time": "2026-12-15T19:29:00.000Z",
+        "reason": "blurring out",
         "delta": 1
       }
     ]
