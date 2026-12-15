@@ -1,0 +1,54 @@
+[
+  {
+    "label": "Richard",
+    "class": "4C",
+    "count": 2,
+    "events": [
+      {
+        "time": "2026-12-15T15:23:00Z",
+        "reason": "Sitting in my chair"
+      },
+      {
+        "time": "2026-12-15T15:24:00Z",
+        "reason": "Not standing up from my chair"
+      }
+    ]
+  },
+  {
+    "label": "Ailyn",
+    "class": "4C",
+    "count": 2,
+    "events": [
+      {
+        "time": "2026-12-15T15:50:00Z",
+        "reason": "Not working"
+      },
+      {
+        "time": "2026-12-15T15:51:00Z",
+        "reason": "Playing in class"
+      }
+    ]
+  },
+  {
+    "label": "Adriana",
+    "class": "4C",
+    "count": 1,
+    "events": [
+      {
+        "time": "2026-12-15T15:49:00Z",
+        "reason": "Not working"
+      }
+    ]
+  },
+  {
+    "label": "Alia",
+    "class": "4C",
+    "count": 1,
+    "events": [
+      {
+        "time": "2026-12-15T15:51:00Z",
+        "reason": "Not working"
+      }
+    ]
+  }
+]
