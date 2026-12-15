@@ -378,12 +378,18 @@
   {
     "label": "Nicole",
     "class": "4B",
-    "count": 1,
+    "count": 2,
     "events": [
       {
         "id": "92f4fe62-ff76-4a38-a407-6a053a91e4d4",
         "time": "2026-12-15T20:05:00.000Z",
         "reason": "sitting weirdly on her chair",
+        "delta": 1
+      },
+      {
+        "id": "15890ee5-addb-4732-b3ef-3dd952b14200",
+        "time": "2026-12-15T20:32:00.000Z",
+        "reason": "sitting terribly on her seat",
         "delta": 1
       }
     ]
