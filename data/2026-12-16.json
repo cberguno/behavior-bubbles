@@ -78,13 +78,31 @@
   {
     "label": "Cruz",
     "class": "4B",
-    "count": 1,
+    "count": 4,
     "events": [
       {
         "id": "1711e291-b8b7-4252-9119-8b994fd0ad8a",
         "time": "2026-12-16T17:30:00.000Z",
         "delta": 1,
         "reason": "playing in class"
+      },
+      {
+        "id": "78ac4320-eeb5-411d-9ae9-a54eb6c2a2e5",
+        "time": "2026-12-16T17:52:00.000Z",
+        "delta": 1,
+        "reason": "standing up"
+      },
+      {
+        "id": "e988a3cc-da97-4036-8e52-79d3b8dceeeb",
+        "time": "2026-12-16T18:00:00.000Z",
+        "delta": 1,
+        "reason": "playing instead of lining up"
+      },
+      {
+        "id": "3312b918-2133-4ef5-82cf-c8f0150d5653",
+        "time": "2026-12-16T18:02:00.000Z",
+        "delta": 1,
+        "reason": "playing in the line"
       }
     ]
   },
@@ -98,6 +116,19 @@
         "time": "2026-12-16T17:32:00.000Z",
         "delta": 1,
         "reason": "sitting in the wrong way"
+      }
+    ]
+  },
+  {
+    "label": "Arturo",
+    "class": "4B",
+    "count": 1,
+    "events": [
+      {
+        "id": "ed15f98b-b6db-4096-b0f5-d9f4b37f85ed",
+        "time": "2026-12-16T18:02:00.000Z",
+        "delta": 1,
+        "reason": "playing in the line"
       }
     ]
   }
