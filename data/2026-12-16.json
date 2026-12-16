@@ -40,13 +40,19 @@
   {
     "label": "Javier",
     "class": "4C",
-    "count": 1,
+    "count": 2,
     "events": [
       {
         "id": "1b7d8738-6894-46fd-9724-1e1b49e70401",
         "time": "2026-12-16T16:00:00.000Z",
         "delta": 1,
         "reason": "playing"
+      },
+      {
+        "id": "c755f771-0d51-4b10-af3a-024de1a5e821",
+        "time": "2026-12-16T16:18:00.000Z",
+        "delta": 1,
+        "reason": "playing in the hall (time approximately 10:18 AM)"
       }
     ]
   },
