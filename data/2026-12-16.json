@@ -74,5 +74,18 @@
         "reason": "speaking in the hall"
       }
     ]
+  },
+  {
+    "label": "Cruz",
+    "class": "4B",
+    "count": 1,
+    "events": [
+      {
+        "id": "1711e291-b8b7-4252-9119-8b994fd0ad8a",
+        "time": "2026-12-16T17:30:00.000Z",
+        "delta": 1,
+        "reason": "playing in class"
+      }
+    ]
   }
 ]
