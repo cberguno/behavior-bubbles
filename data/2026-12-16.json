@@ -15,7 +15,7 @@
   {
     "label": "Jorge",
     "class": "4C",
-    "count": 2,
+    "count": 3,
     "events": [
       {
         "id": "e017654a-7f82-4108-83a4-dd3ad01b6530",
@@ -28,6 +28,12 @@
         "time": "2026-12-16T15:42:00.000Z",
         "delta": 1,
         "reason": "playing games on his computer"
+      },
+      {
+        "id": "7a7eb7bb-3056-48f2-8f95-264a7231d7b1",
+        "time": "2026-12-16T16:30:00.000Z",
+        "delta": 1,
+        "reason": "speaking in the hall"
       }
     ]
   },
@@ -41,6 +47,25 @@
         "time": "2026-12-16T16:00:00.000Z",
         "delta": 1,
         "reason": "playing"
+      }
+    ]
+  },
+  {
+    "label": "Richard",
+    "class": "4C",
+    "count": 2,
+    "events": [
+      {
+        "id": "4e0b0b87-dda0-43cf-9a7e-13ca568433e8",
+        "time": "2026-12-16T16:27:00.000Z",
+        "delta": 1,
+        "reason": "too loud in the hall"
+      },
+      {
+        "id": "c672c4fc-af56-4232-ae10-82118c959ee4",
+        "time": "2026-12-16T16:30:00.000Z",
+        "delta": 1,
+        "reason": "speaking in the hall"
       }
     ]
   }
