@@ -87,5 +87,18 @@
         "reason": "playing in class"
       }
     ]
+  },
+  {
+    "label": "Luis",
+    "class": "4B",
+    "count": 1,
+    "events": [
+      {
+        "id": "9ae83b9f-9991-4ab7-93f4-5884060ca4db",
+        "time": "2026-12-16T17:32:00.000Z",
+        "delta": 1,
+        "reason": "sitting in the wrong way"
+      }
+    ]
   }
 ]
