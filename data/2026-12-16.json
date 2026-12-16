@@ -11,5 +11,37 @@
         "reason": "playing"
       }
     ]
+  },
+  {
+    "label": "Jorge",
+    "class": "4C",
+    "count": 2,
+    "events": [
+      {
+        "id": "e017654a-7f82-4108-83a4-dd3ad01b6530",
+        "time": "2026-12-16T15:42:00.000Z",
+        "delta": 1,
+        "reason": "playing games on his computer"
+      },
+      {
+        "id": "4dc9324f-9bc6-4bfd-a4d0-5e58cd0d6625",
+        "time": "2026-12-16T15:42:00.000Z",
+        "delta": 1,
+        "reason": "playing games on his computer"
+      }
+    ]
+  },
+  {
+    "label": "Javier",
+    "class": "4C",
+    "count": 1,
+    "events": [
+      {
+        "id": "1b7d8738-6894-46fd-9724-1e1b49e70401",
+        "time": "2026-12-16T16:00:00.000Z",
+        "delta": 1,
+        "reason": "playing"
+      }
+    ]
   }
 ]
